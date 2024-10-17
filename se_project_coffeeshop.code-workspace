@@ -9,5 +9,7 @@
       "path": "../../../Downloads/favicon"
     }
   ],
-  "settings": {}
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "se_project_coffeeshop"
+  }
 }
